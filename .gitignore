@@ -1,0 +1,19 @@
+# Large binary/generated files
+*.pkl
+progress.json
+
+# Logs
+*.log
+
+# Copies directory
+copies/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Editor/OS
+.DS_Store
+*.swp
